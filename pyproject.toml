@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "basecoat-py"
+version = "0.1.0"
+description = "Modern Python UIs Powered by Basecoat UI"
+authors = ["Teams <teams@dotlabs.dev>"]
+license = "MIT"
+readme = "README.md"
+packages = [{include = "basecoat"}]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+requests = "^2.32.3"
+lucide-py = "^0.1.1"
+jq-utils = "^0.1.1"
+uvicorn = "^0.38.0"
+tagflow = "^0.12.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
